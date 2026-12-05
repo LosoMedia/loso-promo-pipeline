@@ -1,0 +1,52 @@
+# Deploys from github.com/LosoMedia/loso-promo-pipeline, main branch.
+# This is a separate Render web service from Loungin With Loso.
+# Do not put secret values in this file. Paste them in the Render dashboard.
+services:
+  - type: web
+    name: loso-promo-pipeline
+    runtime: node
+    plan: 0.5c-512mb
+    repo: https://github.com/LosoMedia/loso-promo-pipeline
+    branch: main
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    disk:
+      name: promo-videos
+      mountPath: /var/data
+      sizeGB: 10
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: DATA_DIR
+        value: /var/data
+      - key: DRY_RUN
+        value: "true"
+      - key: AUTO_POST
+        value: "false"
+      - key: FILE_RETENTION_DAYS
+        value: "3"
+      - key: YT_CHANNEL_ID
+        value: "UCf1nE42OEknmPd5wVXiiyaA"
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: TOKEN_ENCRYPTION_KEY
+        generateValue: true
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: META_APP_ID
+        sync: false
+      - key: META_APP_SECRET
+        sync: false
+      - key: TIKTOK_CLIENT_KEY
+        sync: false
+      - key: TIKTOK_CLIENT_SECRET
+        sync: false

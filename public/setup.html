@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Setup · Loso Jones promo pipeline</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Setup · Loso <span>Jones</span></h1>
+      <div class="sub">Attach each platform once inside this signed-in session.</div>
+    </div>
+    <div class="row">
+      <a class="btn secondary" href="/">Dashboard</a>
+      <form method="post" action="/logout"><button class="secondary" type="submit">Log out</button></form>
+    </div>
+  </header>
+  <main>
+    <div id="flash"></div>
+    <p>Google, Meta and TikTok each have their own approval screen, so they can't share a single consent page. Attach them here one after another. Meta's one Facebook Login covers both the Facebook Page and the linked Instagram account.</p>
+    <div class="card" id="platforms"></div>
+  </main>
+  <script src="/setup.js"></script>
+</body>
+</html>

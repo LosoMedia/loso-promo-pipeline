@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <title>Loso Jones</title>
+ <entry>
+  <id>yt:video:af3eoG6vh2A</id>
+  <yt:videoId>af3eoG6vh2A</yt:videoId>
+  <title>Underneath This Smile - Loso Jones</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/af3eoG6vh2A"/>
+  <published>2026-11-29T18:52:40+00:00</published>
+  <media:group>
+   <media:description>Behind every smile is a story people never see. A dark, emotionally charged look at bottled-up anger, betrayal, resentment, and the dangerous line between holding it together and losing control.
+
+#LosoJones #UnderneathThisSmile #KingEmo #EmoRap #NewMusic</media:description>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:zx8puh3hUXY</id>
+  <yt:videoId>zx8puh3hUXY</yt:videoId>
+  <title>Underneath This Smile - Loso Jones</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=zx8puh3hUXY"/>
+  <published>2026-11-27T20:20:22+00:00</published>
+  <media:group>
+   <media:description>They see the smile, but they don't see what's underneath it.
+
+"Underneath This Smile" dives into the darker side of betrayal, bottled-up anger, and the emotional damage that comes from being pushed past your breaking point.
+
+🎧 Loso Jones | Underneath This Smile</media:description>
+  </media:group>
+ </entry>
+</feed>

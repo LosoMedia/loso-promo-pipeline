@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · Loso Jones promo pipeline</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Loso <span>Jones</span> promo pipeline</h1>
+      <div class="sub" id="meta"></div>
+    </div>
+    <div class="row">
+      <label class="toggle"><input id="autoPost" type="checkbox"> AUTO_POST</label>
+      <button id="watch" class="secondary" type="button">Check YouTube now</button>
+      <a class="btn secondary" href="/setup">Setup</a>
+      <form method="post" action="/logout"><button class="secondary" type="submit">Log out</button></form>
+    </div>
+  </header>
+  <main>
+    <div id="banner"></div>
+    <div class="card">
+      <h2>Videos</h2>
+      <div id="videos">Loading…</div>
+    </div>
+    <div class="card">
+      <h2>Log</h2>
+      <div class="log" id="log"></div>
+    </div>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
